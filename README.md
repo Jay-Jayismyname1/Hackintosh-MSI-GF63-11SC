@@ -22,7 +22,7 @@ What is working:
   - [ ] Webcam
   - [ ] Keyboard/Trackpad (With gestures)
   - [ ] Airdrop
-  - [ ] HDMI (External monitor)
+  - [ ] HDMI
 
 What's not working:
 
