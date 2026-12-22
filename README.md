@@ -14,7 +14,7 @@ I got macOS Sequoia working on my MSI GF63 11SC and everything works except AirD
 
 What is working:
 
-  - [ ] Metal, Acceleration, Night Shift, Brightness control
+  - [ ] Metal, Acceleration, Night Shift
   - [ ] Sound
   - [ ] Wifi
   - [ ] Bluetooth
@@ -29,6 +29,7 @@ What's not working:
   - [ ] Internal mic
   - [ ] Sleep (Kernal panic but internal eDP turns off, and will turn back on if woken up before full sleep)
   - [ ] Brightness keys
+  - [ ] Brightness control
 
 ** Side Note 
    Once installed you need to head to System Prefrences --> Sound --> Output and change it to Line Out (The last One).
