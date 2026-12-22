@@ -21,13 +21,13 @@ What is working:
   - [ ] CPU Power management
   - [ ] Webcam
   - [ ] Keyboard/Trackpad (With gestures)
+  - [ ] Airdrop
+  - [ ] HDMI (External monitor)
 
 What's not working:
 
   - [ ] Internal mic
-  - [ ] Airdrop
-  - [ ] Sleep
-  - [ ] HDMI (External monitor)
+  - [ ] Sleep (Kernal panic but internal eDP turns off, and will turn back on if woken up before full sleep)
   - [ ] Brightness keys
 
 ** Side Note 
